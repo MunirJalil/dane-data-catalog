@@ -7,12 +7,12 @@
   "description": "Código de la división Político Administrativa del país, Actualización a corte 30 diciembre 2024.",
   "category": "Mapas Nacionales",
   "tags": [
-   "codigo",
-   "departamento",
-   "municipio",
+   "actualización",
    "divipola",
+   "departamento",
    "división policito administrativa",
-   "actualización"
+   "codigo",
+   "municipio"
   ],
   "publisher": "Departamento Administrativo Nacional de Estadística - DANE",
   "attribution": "Departamento Administrativo Nacional de Estadística - DANE",
@@ -23,22 +23,16 @@
   "created_at": "2016-07-14T02:37:52.000Z",
   "updated_at": "2026-09-24T23:53:50.000Z",
   "data_updated_at": "2025-01-24T20:44:32.000Z",
-  "page_views_total": 203035,
-  "download_count": 278565,
+  "page_views_total": 204002,
+  "download_count": 278605,
   "license": "Creative Commons Attribution | Share Alike 4.0 International",
   "landing_page": "https://www.datos.gov.co/d/gdxc-w37w",
   "api_endpoint": "https://www.datos.gov.co/resource/gdxc-w37w.json",
   "csv_download": "https://www.datos.gov.co/api/views/gdxc-w37w/rows.csv?accessType=DOWNLOAD",
   "columns": [
    {
-    "field": "cod_mpio",
-    "name": "Código Municipio",
-    "type": "Text",
-    "description": ""
-   },
-   {
-    "field": "dpto",
-    "name": "Nombre Departamento",
+    "field": "latitud",
+    "name": "Latitud",
     "type": "Text",
     "description": ""
    },
@@ -61,14 +55,20 @@
     "description": ""
    },
    {
-    "field": "latitud",
-    "name": "Latitud",
+    "field": "cod_dpto",
+    "name": "Código Departamento",
     "type": "Text",
     "description": ""
    },
    {
-    "field": "cod_dpto",
-    "name": "Código Departamento",
+    "field": "dpto",
+    "name": "Nombre Departamento",
+    "type": "Text",
+    "description": ""
+   },
+   {
+    "field": "cod_mpio",
+    "name": "Código Municipio",
     "type": "Text",
     "description": ""
    }
@@ -82,13 +82,13 @@
   "description": "Código de la división Político Administrativa del país, Actualización a corte 30 diciembre 2024.",
   "category": "Mapas Nacionales",
   "tags": [
-   "centro poblado",
-   "divipola",
-   "areas no municipalizadas",
-   "cabeceras municipales",
    "departamento",
+   "cabeceras municipales",
+   "divipola",
    "codigo",
-   "municipios"
+   "areas no municipalizadas",
+   "municipios",
+   "centro poblado"
   ],
   "publisher": "Departamento Administrativo Nacional de Estadística - DANE",
   "attribution": "Departamento Administrativo Nacional de Estadísticas - DANE, Bogotá D.C.",
@@ -99,46 +99,16 @@
   "created_at": "2020-06-11T15:39:41.000Z",
   "updated_at": "2026-05-18T16:41:13.000Z",
   "data_updated_at": "2025-01-24T21:14:58.000Z",
-  "page_views_total": 20049,
-  "download_count": 4164,
+  "page_views_total": 20187,
+  "download_count": 4171,
   "license": "Creative Commons Attribution | Share Alike 4.0 International",
   "landing_page": "https://www.datos.gov.co/d/xaxy-8nri",
   "api_endpoint": "https://www.datos.gov.co/resource/xaxy-8nri.json",
   "csv_download": "https://www.datos.gov.co/api/views/xaxy-8nri/rows.csv?accessType=DOWNLOAD",
   "columns": [
    {
-    "field": "nombre_municipio",
-    "name": "Nombre Municipio",
-    "type": "Text",
-    "description": ""
-   },
-   {
-    "field": "codigo_departamento",
-    "name": "Código Departamento",
-    "type": "Text",
-    "description": ""
-   },
-   {
-    "field": "codigo_municipio",
-    "name": "Codigo Municipio",
-    "type": "Text",
-    "description": ""
-   },
-   {
-    "field": "nombre_centro_poblado",
-    "name": "Nombre Centro Poblado",
-    "type": "Text",
-    "description": ""
-   },
-   {
-    "field": "tipo_centro_poblado",
-    "name": "Tipo*",
-    "type": "Text",
-    "description": "* CM (Cabecera municipal), CP (Centro poblado), ANM (Área no municipalizada)."
-   },
-   {
-    "field": "nombre_departamento",
-    "name": "Nombre_departamento",
+    "field": "longitud",
+    "name": "longitud",
     "type": "Text",
     "description": ""
    },
@@ -149,14 +119,44 @@
     "description": ""
    },
    {
-    "field": "longitud",
-    "name": "longitud",
+    "field": "nombre_departamento",
+    "name": "Nombre_departamento",
+    "type": "Text",
+    "description": ""
+   },
+   {
+    "field": "tipo_centro_poblado",
+    "name": "Tipo*",
+    "type": "Text",
+    "description": "* CM (Cabecera municipal), CP (Centro poblado), ANM (Área no municipalizada)."
+   },
+   {
+    "field": "nombre_municipio",
+    "name": "Nombre Municipio",
     "type": "Text",
     "description": ""
    },
    {
     "field": "latitud",
     "name": "Latitud",
+    "type": "Text",
+    "description": ""
+   },
+   {
+    "field": "codigo_departamento",
+    "name": "Código Departamento",
+    "type": "Text",
+    "description": ""
+   },
+   {
+    "field": "nombre_centro_poblado",
+    "name": "Nombre Centro Poblado",
+    "type": "Text",
+    "description": ""
+   },
+   {
+    "field": "codigo_municipio",
+    "name": "Codigo Municipio",
     "type": "Text",
     "description": ""
    }
@@ -170,9 +170,9 @@
   "description": "Código de la división Político Administrativa del país, Actualización a corte 30 diciembre 2024.",
   "category": "Mapas Nacionales",
   "tags": [
-   "departamento",
+   "divipola",
    "codigo",
-   "divipola"
+   "departamento"
   ],
   "publisher": "Departamento Administrativo Nacional de Estadística - DANE",
   "attribution": "Departamento Administrativo Nacional de Estadísticas - DANE, Bogotá D.C.",
@@ -183,16 +183,16 @@
   "created_at": "2020-06-12T13:11:24.000Z",
   "updated_at": "2026-05-18T16:40:42.000Z",
   "data_updated_at": "2025-01-23T21:56:46.000Z",
-  "page_views_total": 22543,
-  "download_count": 2350,
+  "page_views_total": 22681,
+  "download_count": 2352,
   "license": "Creative Commons Attribution | Share Alike 4.0 International",
   "landing_page": "https://www.datos.gov.co/d/vcjz-niiq",
   "api_endpoint": "https://www.datos.gov.co/resource/vcjz-niiq.json",
   "csv_download": "https://www.datos.gov.co/api/views/vcjz-niiq/rows.csv?accessType=DOWNLOAD",
   "columns": [
    {
-    "field": "nombre_departamento",
-    "name": "Nombre Departamento",
+    "field": "codigo_departamento",
+    "name": "Código Departamento",
     "type": "Text",
     "description": ""
    },
@@ -209,8 +209,8 @@
     "description": ""
    },
    {
-    "field": "codigo_departamento",
-    "name": "Código Departamento",
+    "field": "nombre_departamento",
+    "name": "Nombre Departamento",
     "type": "Text",
     "description": ""
    }
@@ -224,10 +224,10 @@
   "description": "Rendimiento de arroz paddy verde expresados en toneladas por hectárea según zona semestre, sistema de producción y zona arrocera.",
   "category": "Agricultura y Desarrollo Rural",
   "tags": [
-   "fondo nacional del arroz",
+   "fedearroz",
    "arroz",
-   "arroz paddy",
-   "fedearroz"
+   "fondo nacional del arroz",
+   "arroz paddy"
   ],
   "publisher": "FEDERACION NACIONAL DE ARROCEROS FNA",
   "attribution": "DANE- FEDEARROZ",
@@ -238,36 +238,36 @@
   "created_at": "2026-10-09T17:01:31.000Z",
   "updated_at": "2026-10-15T13:16:59.000Z",
   "data_updated_at": "2026-10-15T13:16:59.000Z",
-  "page_views_total": 358,
-  "download_count": 64,
+  "page_views_total": 381,
+  "download_count": 65,
   "license": "",
   "landing_page": "https://www.datos.gov.co/d/q3f2-pgh3",
   "api_endpoint": "https://www.datos.gov.co/resource/q3f2-pgh3.json",
   "csv_download": "https://www.datos.gov.co/api/views/q3f2-pgh3/rows.csv?accessType=DOWNLOAD",
   "columns": [
    {
+    "field": "sistema",
+    "name": "SISTEMA",
+    "type": "Text",
+    "description": "sistema de producción (riego /secano)"
+   },
+   {
+    "field": "semestre",
+    "name": "SEMESTRE",
+    "type": "Text",
+    "description": "indica el semestre de reporte de los rendimientos calculados a partir de la cosecha del respectivo periodo"
+   },
+   {
+    "field": "ano",
+    "name": "ANO",
+    "type": "Text",
+    "description": "Indica el año al cual corresponde  esta información"
+   },
+   {
     "field": "total_nacional",
     "name": "TOTAL NACIONAL",
     "type": "Number",
     "description": "Rendimiento promedio nacional, calculado a partir de la ponderación del área cosechada en el respectivo periodo"
-   },
-   {
-    "field": "santanderes",
-    "name": "SANTANDERES",
-    "type": "Number",
-    "description": "Rendimientos calculados para  el respectivo periodo en la zona de Santanderes"
-   },
-   {
-    "field": "centro",
-    "name": "CENTRO",
-    "type": "Number",
-    "description": "Rendimientos calculados para  el respectivo periodo en la zona Centro que comprende los departamentos de Caquetá, Cauca, Cundinamarca, Huila, Nariño, Tolima y Valle del Cauca."
-   },
-   {
-    "field": "bajo_cauca",
-    "name": "BAJO CAUCA",
-    "type": "Number",
-    "description": "Rendimientos calculados para  el respectivo periodo en la zona de Bajo Cauca que comprende los departamentos de  Antioquia, Bolívar, Chocó, Córdoba y Sucre."
    },
    {
     "field": "llanos",
@@ -282,22 +282,22 @@
     "description": "Rendimientos calculados para  el respectivo periodo en la zona de Costa Norte que comprende Atlántico, Cesar, La Guajira, Magdalena y el municipio de Yondó en Antioquia."
    },
    {
-    "field": "semestre",
-    "name": "SEMESTRE",
-    "type": "Text",
-    "description": "indica el semestre de reporte de los rendimientos calculados a partir de la cosecha del respectivo periodo"
+    "field": "santanderes",
+    "name": "SANTANDERES",
+    "type": "Number",
+    "description": "Rendimientos calculados para  el respectivo periodo en la zona de Santanderes"
    },
    {
-    "field": "sistema",
-    "name": "SISTEMA",
-    "type": "Text",
-    "description": "sistema de producción (riego /secano)"
+    "field": "bajo_cauca",
+    "name": "BAJO CAUCA",
+    "type": "Number",
+    "description": "Rendimientos calculados para  el respectivo periodo en la zona de Bajo Cauca que comprende los departamentos de  Antioquia, Bolívar, Chocó, Córdoba y Sucre."
    },
    {
-    "field": "ano",
-    "name": "ANO",
-    "type": "Text",
-    "description": "Indica el año al cual corresponde  esta información"
+    "field": "centro",
+    "name": "CENTRO",
+    "type": "Number",
+    "description": "Rendimientos calculados para  el respectivo periodo en la zona Centro que comprende los departamentos de Caquetá, Cauca, Cundinamarca, Huila, Nariño, Tolima y Valle del Cauca."
    }
   ]
  },
@@ -309,10 +309,10 @@
   "description": "área sembrada en arroz mecanizado.",
   "category": "Agricultura y Desarrollo Rural",
   "tags": [
-   "arroz",
+   "arroz paddy",
    "fondo nacional del arroz",
-   "siembras",
-   "arroz paddy"
+   "arroz",
+   "siembras"
   ],
   "publisher": "FEDERACION NACIONAL DE ARROCEROS FNA",
   "attribution": "DANE- FEDEARROZ",
@@ -323,13 +323,49 @@
   "created_at": "2026-10-09T15:31:57.000Z",
   "updated_at": "2026-10-09T16:26:45.000Z",
   "data_updated_at": "2026-10-09T16:26:34.000Z",
-  "page_views_total": 173,
-  "download_count": 35,
+  "page_views_total": 187,
+  "download_count": 36,
   "license": "",
   "landing_page": "https://www.datos.gov.co/d/ygbp-8y7a",
   "api_endpoint": "https://www.datos.gov.co/resource/ygbp-8y7a.json",
   "csv_download": "https://www.datos.gov.co/api/views/ygbp-8y7a/rows.csv?accessType=DOWNLOAD",
   "columns": [
+   {
+    "field": "llanos",
+    "name": "LLANOS",
+    "type": "Number",
+    "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona Llanos que comprende Arauca, Casanare, Guaviare, Meta, Vichada y el municipio de Paratebueno en Cundinamarca."
+   },
+   {
+    "field": "bajo_cauca",
+    "name": "BAJO CAUCA",
+    "type": "Number",
+    "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona de Bajo Cauca que comprende los departamentos de  Antioquia, Bolívar, Chocó, Córdoba y Sucre."
+   },
+   {
+    "field": "costa_norte",
+    "name": "COSTA NORTE",
+    "type": "Number",
+    "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona de Costa Norte que comprende Atlántico, Cesar, La Guajira, Magdalena y el municipio de Yondó en Antioquia."
+   },
+   {
+    "field": "semestre",
+    "name": "SEMESTRE",
+    "type": "Text",
+    "description": "Indica el semestre en que se realizaron las siembras de arroz"
+   },
+   {
+    "field": "total_nacional",
+    "name": "TOTAL NACIONAL",
+    "type": "Number",
+    "description": "sumatoria de los valores registrados por año, sistema  y semestre de cada zona arrocera"
+   },
+   {
+    "field": "centro",
+    "name": "CENTRO",
+    "type": "Number",
+    "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona Centro que comprende los departamentos de Caquetá, Cauca, Cundinamarca, Huila, Nariño, Tolima y Valle del Cauca."
+   },
    {
     "field": "sistema",
     "name": "SISTEMA",
@@ -347,42 +383,6 @@
     "name": "SANTANDERES",
     "type": "Number",
     "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona de Santanderes"
-   },
-   {
-    "field": "semestre",
-    "name": "SEMESTRE",
-    "type": "Text",
-    "description": "Indica el semestre en que se realizaron las siembras de arroz"
-   },
-   {
-    "field": "llanos",
-    "name": "LLANOS",
-    "type": "Number",
-    "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona Llanos que comprende Arauca, Casanare, Guaviare, Meta, Vichada y el municipio de Paratebueno en Cundinamarca."
-   },
-   {
-    "field": "costa_norte",
-    "name": "COSTA NORTE",
-    "type": "Number",
-    "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona de Costa Norte que comprende Atlántico, Cesar, La Guajira, Magdalena y el municipio de Yondó en Antioquia."
-   },
-   {
-    "field": "bajo_cauca",
-    "name": "BAJO CAUCA",
-    "type": "Number",
-    "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona de Bajo Cauca que comprende los departamentos de  Antioquia, Bolívar, Chocó, Córdoba y Sucre."
-   },
-   {
-    "field": "total_nacional",
-    "name": "TOTAL NACIONAL",
-    "type": "Number",
-    "description": "sumatoria de los valores registrados por año, sistema  y semestre de cada zona arrocera"
-   },
-   {
-    "field": "centro",
-    "name": "CENTRO",
-    "type": "Number",
-    "description": "Hectáreas de arroz sembradas en el correspondiente periodo en la zona Centro que comprende los departamentos de Caquetá, Cauca, Cundinamarca, Huila, Nariño, Tolima y Valle del Cauca."
    }
   ]
  },
@@ -407,36 +407,18 @@
   "created_at": "2026-10-09T16:41:30.000Z",
   "updated_at": "2026-11-09T15:45:17.000Z",
   "data_updated_at": "2026-11-09T15:45:17.000Z",
-  "page_views_total": 78,
-  "download_count": 10,
+  "page_views_total": 96,
+  "download_count": 11,
   "license": "",
   "landing_page": "https://www.datos.gov.co/d/9ukf-8mhd",
   "api_endpoint": "https://www.datos.gov.co/resource/9ukf-8mhd.json",
   "csv_download": "https://www.datos.gov.co/api/views/9ukf-8mhd/rows.csv?accessType=DOWNLOAD",
   "columns": [
    {
-    "field": "bajo_cauca",
-    "name": "BAJO CAUCA",
+    "field": "santanderes",
+    "name": "SANTANDERES",
     "type": "Number",
-    "description": "Comprende los departamentos de  Antioquia, Bolívar, Chocó, Córdoba y Sucre."
-   },
-   {
-    "field": "costa_norte",
-    "name": "COSTA NORTE",
-    "type": "Number",
-    "description": "la zona de Costa Norte que comprende Atlántico, Cesar, La Guajira, Magdalena y el municipio de Yondó en Antioquia"
-   },
-   {
-    "field": "total_nacional",
-    "name": "TOTAL NACIONAL",
-    "type": "Number",
-    "description": "agrega la suma de la producción de todas las zonas arroceras en el respectivo periodo"
-   },
-   {
-    "field": "centro",
-    "name": "CENTRO",
-    "type": "Number",
-    "description": "la zona centro comprende los departamentos de Caquetá, Cauca, Cundinamarca, Huila, Nariño, Tolima y Valle del Cauca."
+    "description": "producción reportada en los departamentos de Santander y Norte de Santander"
    },
    {
     "field": "ano",
@@ -451,10 +433,10 @@
     "description": "la zona Llanos que comprende Arauca, Casanare, Guaviare, Meta, Vichada y el municipio de Paratebueno en Cundinamarca."
    },
    {
-    "field": "santanderes",
-    "name": "SANTANDERES",
+    "field": "centro",
+    "name": "CENTRO",
     "type": "Number",
-    "description": "producción reportada en los departamentos de Santander y Norte de Santander"
+    "description": "la zona centro comprende los departamentos de Caquetá, Cauca, Cundinamarca, Huila, Nariño, Tolima y Valle del Cauca."
    },
    {
     "field": "sistema",
@@ -467,6 +449,24 @@
     "name": "SEMESTRE",
     "type": "Text",
     "description": "corresponde al semestre en el que se obtuvo esta producción"
+   },
+   {
+    "field": "total_nacional",
+    "name": "TOTAL NACIONAL",
+    "type": "Number",
+    "description": "agrega la suma de la producción de todas las zonas arroceras en el respectivo periodo"
+   },
+   {
+    "field": "costa_norte",
+    "name": "COSTA NORTE",
+    "type": "Number",
+    "description": "la zona de Costa Norte que comprende Atlántico, Cesar, La Guajira, Magdalena y el municipio de Yondó en Antioquia"
+   },
+   {
+    "field": "bajo_cauca",
+    "name": "BAJO CAUCA",
+    "type": "Number",
+    "description": "Comprende los departamentos de  Antioquia, Bolívar, Chocó, Córdoba y Sucre."
    }
   ]
  }
